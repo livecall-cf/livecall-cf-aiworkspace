@@ -74,6 +74,13 @@ Ship without waiting for per-step approval, within these rails:
 - Decisions that change normative levels (MUST ↔ SHOULD ↔ MAY) or product
   shape are surfaced to the Org Owner, not taken autonomously.
 
+## Where the Mission Script lives
+
+`livecall-cf-specs/12-mission-scripts/MS-<nnn>-<slug>.md` — the normative
+intent record (folder contract: `12-mission-scripts/README.md`). The lap
+register in `.handoff/LAPS.md` and the mission script MUST agree on lap
+identity: a script references its lap, a lap references its script.
+
 ## What this process does NOT do
 
 - It does not let AESEv2's terminal codes override a shipped system: a
