@@ -18,6 +18,7 @@ work predates this register and is recorded in the code repo's
 | L5 | 2026-12-27 | Ship v0.5.0 (landing page, templates, scheduled sweep, ghost-cron fix) + OPS-INC-001 | specs PRs #5, #7, #8 | code PRs #19–#22 | code `v0.5.0`, specs `v0.3.0` | Stealth/Precision | Ghost cron closed (verified by :17 silence); 24 orphan meetings cleared; ADR-0013 |
 | L6 | 2026-12-27 | Public-surface hygiene (NFR-014) + operator runbook + README refresh | specs PR #10 | code PRs #24, #25 | (with L7) | Stealth/Precision | Public guide tenant-only; operator knowledge homed; D2 reaffirmed |
 | L7 | 2026-12-27 | Enterprise fork program (FR-019/US-14/M17) + docs-page styling fix + ship v0.6.0 | specs PR #11 | code PRs #23, #26, #27, #28 | code `v0.6.0`, specs `v0.4.0` | Stealth/Precision | Fork-capability audit clean (identifiers config-only); docs page scrollable again |
+| L8 | 2026-12-27 | MS-001 admin panel — **specs-only proposal, not implemented** (first mission under the 12-mission-scripts contract) | specs PR #14 (`MS-001-admin-panel.md`) | — none | specs version bump on merge | Stealth/Precision | Intent recorded: GIS auth, D1 allowlist (panel-editable), read-only first build, free-tier-compatible. AESEv2 deferred by Org Owner. Awaiting build-lap authorization. |
 
 ## How to read a row
 
