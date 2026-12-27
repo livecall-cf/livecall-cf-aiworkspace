@@ -14,3 +14,12 @@ sessions/
 package.json
 package-lock.json
 .fuse*
+
+# macOS AppleDouble metadata files
+._*
+
+# Credentials and scratch space — never commit
+.credentials/
+.cache/
+# Handoff — durable working state, tracked despite the //*/ subfolder ignore
+!/.handoff/
